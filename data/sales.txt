@@ -1,0 +1,100 @@
+5001,101,Dell Inspiron 15,1,55000
+5002,102,HP Pavilion x360,1,68500
+5003,103,Lenovo IdeaPad Slim 3,2,94000
+5004,104,Apple MacBook Air M2,1,105000
+5005,105,Samsung Galaxy Tab S9,1,72999
+5006,106,Asus Vivobook 16,1,62000
+5007,107,Acer Aspire 7,2,116000
+5008,108,Logitech MX Master 3S Mouse,3,26997
+5009,109,Canon PIXMA G3770 Printer,1,16999
+5010,110,Epson EcoTank L3250 Printer,2,30998
+5011,111,Sony Bravia 43 Inch LED TV,1,48999
+5012,112,JBL Flip 6 Speaker,4,39996
+5013,113,Seagate Expansion 2TB HDD,2,12998
+5014,114,Western Digital My Passport 1TB,3,14997
+5015,115,SanDisk Ultra 128GB Pen Drive,5,4495
+5016,116,TP-Link Archer C6 Router,2,5198
+5017,117,Intel Core i5 13400 Processor,1,24500
+5018,118,AMD Ryzen 5 7600 Processor,2,45998
+5019,119,Dell UltraSharp 24 Monitor,2,41000
+5020,120,HP LaserJet MFP M233dw,1,23999
+5021,121,Lenovo Legion 5 Gaming Laptop,1,118000
+5022,122,Apple iPad Air 5th Gen,1,58900
+5023,123,Samsung Galaxy A55,2,79998
+5024,124,Asus ROG Strix G16,1,165000
+5025,125,Acer Nitro VG240Y Monitor,3,38997
+5026,126,Logitech K380 Bluetooth Keyboard,5,16495
+5027,127,Canon EOS 1500D DSLR,1,42999
+5028,128,Epson EB-E01 Projector,1,36500
+5029,129,Sony WH-1000XM5 Headphones,2,59980
+5030,130,JBL Tune 770NC Headphones,4,25996
+5031,131,Seagate Barracuda 1TB HDD,3,11697
+5032,132,Western Digital Blue 500GB SSD,4,13996
+5033,133,SanDisk Extreme 256GB SD Card,6,14994
+5034,134,TP-Link Deco M4 Mesh WiFi,2,14998
+5035,135,Intel Core i7 13700K Processor,1,43500
+5036,136,AMD Ryzen 7 7700X Processor,2,73000
+5037,137,Dell XPS 13 Laptop,1,145000
+5038,138,HP Victus 16 Gaming Laptop,1,82000
+5039,139,Lenovo ThinkPad E14,2,144000
+5040,140,Apple iPhone 15,1,79900
+5041,141,Samsung Galaxy S24,1,74999
+5042,142,Asus TUF Gaming A15,1,89000
+5043,143,Acer Swift Go 14,2,137998
+5044,144,Logitech C920 HD Webcam,3,22497
+5045,145,Canon imageCLASS LBP2900B,2,31998
+5046,146,Epson Perfection V39 Scanner,2,14998
+5047,147,Sony PlayStation 5,1,54990
+5048,148,JBL Cinema SB271 Soundbar,2,27998
+5049,149,Seagate FireCuda 1TB SSD,3,26997
+5050,150,Western Digital Elements 4TB HDD,2,20998
+5051,151,SanDisk Portable SSD 1TB,4,35996
+5052,152,TP-Link RE305 Range Extender,3,6897
+5053,153,Intel Core i9 13900K Processor,1,58900
+5054,154,AMD Ryzen 9 7950X Processor,1,61000
+5055,155,Dell Vostro 3520,2,84000
+5056,156,HP 15s Laptop,2,91000
+5057,157,Lenovo Yoga 7i,1,98000
+5058,158,Apple Watch Series 9,2,83800
+5059,159,Samsung Galaxy Watch 6,2,57998
+5060,160,Asus ZenScreen Portable Monitor,1,24999
+5061,161,Acer Chromebook 314,2,57000
+5062,162,Logitech G502 X Mouse,4,23996
+5063,163,Canon Selphy CP1500 Photo Printer,2,21998
+5064,164,Epson L8050 Photo Printer,1,34999
+5065,165,Sony Alpha ZV-E10 Camera,1,61990
+5066,166,JBL PartyBox 110 Speaker,1,32999
+5067,167,Seagate One Touch 5TB HDD,2,23998
+5068,168,Western Digital Black SN770 1TB SSD,3,23997
+5069,169,SanDisk Cruzer Blade 64GB,10,4990
+5070,170,TP-Link TL-SG108 Switch,3,5697
+5071,171,Intel NUC 12 Mini PC,1,49999
+5072,172,AMD Radeon RX 7600 Graphics Card,2,57998
+5073,173,Dell Pro Wireless Keyboard Mouse,5,10995
+5074,174,HP 27fw Monitor,2,33998
+5075,175,Lenovo Tab P12,2,53998
+5076,176,Apple AirPods Pro 2,3,74700
+5077,177,Samsung 980 Pro 1TB SSD,2,21998
+5078,178,Asus RT-AX53U WiFi 6 Router,3,13497
+5079,179,Acer Predator Helios Neo 16,1,135000
+5080,180,Logitech Rally Bar Mini,1,199000
+5081,181,Canon EOS R50 Mirrorless Camera,1,67999
+5082,182,Epson WorkForce DS-410 Scanner,2,45998
+5083,183,Sony SRS-XG300 Speaker,2,43980
+5084,184,JBL Wave Beam Earbuds,4,13996
+5085,185,Seagate IronWolf 4TB NAS HDD,2,20998
+5086,186,Western Digital Red Plus 6TB HDD,1,16999
+5087,187,SanDisk Ultra Dual Drive 256GB,5,9995
+5088,188,TP-Link Omada EAP225 Access Point,2,11998
+5089,189,Intel Arc A750 Graphics Card,2,45998
+5090,190,AMD Ryzen 3 4100 Processor,3,20997
+5091,191,Dell Docking Station WD19S,2,29998
+5092,192,HP Smart Tank 580 Printer,2,35998
+5093,193,Lenovo LOQ 15 Gaming Laptop,1,76000
+5094,194,Apple Mac Mini M2,1,59900
+5095,195,Samsung 55 Inch Crystal 4K TV,1,56999
+5096,196,Asus ProArt PA278QV Monitor,2,65000
+5097,197,Acer Veriton Mini PC,1,39999
+5098,198,Logitech Brio 4K Webcam,2,33998
+5099,199,Canon CanoScan LiDE 400,2,15998
+5100,200,Epson TM-T82III Receipt Printer,3,41997

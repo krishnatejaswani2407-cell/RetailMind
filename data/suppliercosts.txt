@@ -1,0 +1,50 @@
+Warehouse,Dell Technologies India,6
+Warehouse,HP India Sales,7
+Warehouse,Lenovo India Pvt Ltd,6
+Warehouse,Apple India Distribution,12
+Warehouse,Samsung Electronics India,9
+Warehouse,Asus India Pvt Ltd,8
+Warehouse,Acer India Pvt Ltd,8
+Warehouse,Logitech Electronics India,5
+Warehouse,Canon India Pvt Ltd,7
+Warehouse,Epson India Pvt Ltd,7
+Warehouse,Sony India Pvt Ltd,10
+Warehouse,JBL Harman India,6
+Warehouse,Seagate Technology India,5
+Warehouse,Western Digital India,5
+Warehouse,SanDisk India Distribution,4
+Warehouse,TP-Link India Pvt Ltd,4
+Warehouse,Intel India Distribution,11
+Warehouse,AMD India Distribution,11
+Warehouse,Redington India Ltd,3
+Warehouse,Ingram Micro India,3
+Warehouse,Tech Data India,4
+Warehouse,RP Tech India,4
+Warehouse,Synnex India,5
+Warehouse,Vijay Sales Distribution,6
+Warehouse,Croma Retail Supply,6
+Regional Hub,Dell Technologies India,9
+Regional Hub,HP India Sales,10
+Regional Hub,Lenovo India Pvt Ltd,9
+Regional Hub,Apple India Distribution,16
+Regional Hub,Samsung Electronics India,13
+Regional Hub,Asus India Pvt Ltd,12
+Regional Hub,Acer India Pvt Ltd,12
+Regional Hub,Logitech Electronics India,8
+Regional Hub,Canon India Pvt Ltd,11
+Regional Hub,Epson India Pvt Ltd,11
+Regional Hub,Sony India Pvt Ltd,14
+Regional Hub,JBL Harman India,9
+Regional Hub,Seagate Technology India,8
+Regional Hub,Western Digital India,8
+Regional Hub,SanDisk India Distribution,7
+Regional Hub,TP-Link India Pvt Ltd,7
+Regional Hub,Intel India Distribution,15
+Regional Hub,AMD India Distribution,15
+Regional Hub,Redington India Ltd,5
+Regional Hub,Ingram Micro India,5
+Regional Hub,Tech Data India,6
+Regional Hub,RP Tech India,6
+Regional Hub,Synnex India,7
+Regional Hub,Vijay Sales Distribution,9
+Regional Hub,Croma Retail Supply,9

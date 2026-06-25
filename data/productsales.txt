@@ -1,0 +1,100 @@
+101,Dell Inspiron 15,420
+102,HP Pavilion x360,310
+103,Lenovo IdeaPad Slim 3,680
+104,Apple MacBook Air M2,145
+105,Samsung Galaxy Tab S9,230
+106,Asus Vivobook 16,390
+107,Acer Aspire 7,510
+108,Logitech MX Master 3S Mouse,940
+109,Canon PIXMA G3770 Printer,360
+110,Epson EcoTank L3250 Printer,430
+111,Sony Bravia 43 Inch LED TV,185
+112,JBL Flip 6 Speaker,780
+113,Seagate Expansion 2TB HDD,890
+114,Western Digital My Passport 1TB,1020
+115,SanDisk Ultra 128GB Pen Drive,1450
+116,TP-Link Archer C6 Router,1120
+117,Intel Core i5 13400 Processor,260
+118,AMD Ryzen 5 7600 Processor,275
+119,Dell UltraSharp 24 Monitor,330
+120,HP LaserJet MFP M233dw,210
+121,Lenovo Legion 5 Gaming Laptop,95
+122,Apple iPad Air 5th Gen,190
+123,Samsung Galaxy A55,480
+124,Asus ROG Strix G16,60
+125,Acer Nitro VG240Y Monitor,540
+126,Logitech K380 Bluetooth Keyboard,1180
+127,Canon EOS 1500D DSLR,155
+128,Epson EB-E01 Projector,120
+129,Sony WH-1000XM5 Headphones,290
+130,JBL Tune 770NC Headphones,870
+131,Seagate Barracuda 1TB HDD,980
+132,Western Digital Blue 500GB SSD,1050
+133,SanDisk Extreme 256GB SD Card,930
+134,TP-Link Deco M4 Mesh WiFi,610
+135,Intel Core i7 13700K Processor,135
+136,AMD Ryzen 7 7700X Processor,150
+137,Dell XPS 13 Laptop,75
+138,HP Victus 16 Gaming Laptop,140
+139,Lenovo ThinkPad E14,165
+140,Apple iPhone 15,520
+141,Samsung Galaxy S24,450
+142,Asus TUF Gaming A15,125
+143,Acer Swift Go 14,180
+144,Logitech C920 HD Webcam,760
+145,Canon imageCLASS LBP2900B,340
+146,Epson Perfection V39 Scanner,420
+147,Sony PlayStation 5,205
+148,JBL Cinema SB271 Soundbar,390
+149,Seagate FireCuda 1TB SSD,560
+150,Western Digital Elements 4TB HDD,430
+151,SanDisk Portable SSD 1TB,590
+152,TP-Link RE305 Range Extender,970
+153,Intel Core i9 13900K Processor,85
+154,AMD Ryzen 9 7950X Processor,80
+155,Dell Vostro 3520,610
+156,HP 15s Laptop,590
+157,Lenovo Yoga 7i,110
+158,Apple Watch Series 9,260
+159,Samsung Galaxy Watch 6,310
+160,Asus ZenScreen Portable Monitor,240
+161,Acer Chromebook 314,360
+162,Logitech G502 X Mouse,820
+163,Canon Selphy CP1500 Photo Printer,500
+164,Epson L8050 Photo Printer,135
+165,Sony Alpha ZV-E10 Camera,115
+166,JBL PartyBox 110 Speaker,125
+167,Seagate One Touch 5TB HDD,280
+168,Western Digital Black SN770 1TB SSD,720
+169,SanDisk Cruzer Blade 64GB,1500
+170,TP-Link TL-SG108 Switch,1040
+171,Intel NUC 12 Mini PC,130
+172,AMD Radeon RX 7600 Graphics Card,170
+173,Dell Pro Wireless Keyboard Mouse,990
+174,HP 27fw Monitor,290
+175,Lenovo Tab P12,355
+176,Apple AirPods Pro 2,640
+177,Samsung 980 Pro 1TB SSD,580
+178,Asus RT-AX53U WiFi 6 Router,690
+179,Acer Predator Helios Neo 16,70
+180,Logitech Rally Bar Mini,22
+181,Canon EOS R50 Mirrorless Camera,90
+182,Epson WorkForce DS-410 Scanner,210
+183,Sony SRS-XG300 Speaker,255
+184,JBL Wave Beam Earbuds,1160
+185,Seagate IronWolf 4TB NAS HDD,245
+186,Western Digital Red Plus 6TB HDD,160
+187,SanDisk Ultra Dual Drive 256GB,1080
+188,TP-Link Omada EAP225 Access Point,465
+189,Intel Arc A750 Graphics Card,150
+190,AMD Ryzen 3 4100 Processor,430
+191,Dell Docking Station WD19S,240
+192,HP Smart Tank 580 Printer,315
+193,Lenovo LOQ 15 Gaming Laptop,105
+194,Apple Mac Mini M2,130
+195,Samsung 55 Inch Crystal 4K TV,175
+196,Asus ProArt PA278QV Monitor,95
+197,Acer Veriton Mini PC,125
+198,Logitech Brio 4K Webcam,350
+199,Canon CanoScan LiDE 400,445
+200,Epson TM-T82III Receipt Printer,380

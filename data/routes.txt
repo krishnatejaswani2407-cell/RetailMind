@@ -1,0 +1,50 @@
+Warehouse,Store A,12
+Warehouse,Store B,18
+Warehouse,Store C,24
+Warehouse,Store D,31
+Warehouse,Store E,27
+Warehouse,Regional Hub,15
+Regional Hub,North Hub,22
+Regional Hub,South Hub,26
+Regional Hub,East Hub,20
+Regional Hub,West Hub,28
+North Hub,Store A,9
+North Hub,Store B,14
+North Hub,Store C,33
+North Hub,Store D,41
+North Hub,Store E,37
+South Hub,Store A,36
+South Hub,Store B,29
+South Hub,Store C,11
+South Hub,Store D,16
+South Hub,Store E,21
+East Hub,Store A,25
+East Hub,Store B,19
+East Hub,Store C,8
+East Hub,Store D,34
+East Hub,Store E,30
+West Hub,Store A,17
+West Hub,Store B,23
+West Hub,Store C,32
+West Hub,Store D,10
+West Hub,Store E,13
+Store A,Store B,7
+Store A,Store C,19
+Store A,Store D,28
+Store A,Store E,35
+Store B,Store C,12
+Store B,Store D,22
+Store B,Store E,26
+Store C,Store D,9
+Store C,Store E,18
+Store D,Store E,6
+Warehouse,North Hub,39
+Warehouse,South Hub,42
+Warehouse,East Hub,34
+Warehouse,West Hub,37
+North Hub,East Hub,45
+North Hub,West Hub,48
+South Hub,East Hub,44
+South Hub,West Hub,46
+East Hub,West Hub,52
+Store E,Regional Hub,16
